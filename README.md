@@ -1,26 +1,24 @@
-# Banking & Financial Analysis
+# Banking & Financial Analytics
 
-A synthetic banking analytics project covering transaction activity, customer segments, channel usage, and monthly transaction trends.
+Portfolio analysis of banking transactions using Python, SQL and Power BI.
 
-## Stack
-Python, pandas, NumPy, Matplotlib, SQL; Power BI-ready CSV outputs.
+## Deliverables
+- Jupyter notebook for synthetic data generation, cleaning, KPI analysis and visualization
+- SQL query examples in sql/
+- Power BI dashboard specification in powerbi/dashboard_spec.md
+- Business recommendations and validation checklist in docs/
 
-## Run
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-python src/analysis.py
-```
+## KPIs
+transaction volume, total value, channel mix and average transaction value
 
-## Outputs
-Transactions, customer dimension, monthly summary, channel summary, segment summary, and charts in `outputs/`.
+## Run locally
+Install dependencies with pip install -r requirements.txt, launch Jupyter Lab, and run notebooks/01_analysis.ipynb. The notebook exports data/processed/analysis_dataset.csv.
 
-## Questions explored
-- How many transactions and what total transaction value are recorded?
-- Which channels and customer segments are most active?
-- How does transaction activity change monthly?
+## Data notice
+The notebook uses synthetic demonstration data only. Results are illustrative, not findings about a real organization or population. Validate all metrics before making decisions.
 
-## Data note
-Fictional data only; no real account, card, or personal information is included. This is an analytics exercise, not financial advice or fraud detection.
+## Power BI
+Follow the dashboard specification and create the native PBIX file in Power BI Desktop. PBIX binaries are not generated automatically by this repository.
+
+## Author
+Chitrang
