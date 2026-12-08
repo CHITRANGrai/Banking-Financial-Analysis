@@ -32,3 +32,21 @@ Follow `powerbi/domain_dashboard_spec.md`, reconcile measures against Python and
 
 ## Author
 Chitrang
+
+## Measured findings (synthetic dataset)
+
+The notebook was executed successfully against the included synthetic dataset (650 transaction records). Figures below are calculated from the committed CSV and are for portfolio demonstration only.
+
+- **Transaction count:** 650.
+- **Total transaction value:** $265,644.00.
+- **Average transaction value:** $408.68.
+- **Transaction volume by channel:** ATM 168; Branch 163; Web 162; Mobile 157.
+- **Transaction value by channel:** ATM $71,308.12; Web $69,210.06; Branch $66,736.40; Mobile $58,389.42.
+
+**Interpretation:** ATM has the highest transaction count and total value in this sample, while Mobile has the lowest total value. Compare channel mix and average transaction value before drawing operational conclusions.
+
+> Data is synthetic and does not represent real customer accounts or bank activity.
+
+## Power BI report status
+
+The report layout and DAX measures are specified in [powerbi/domain_dashboard_spec.md](powerbi/domain_dashboard_spec.md). A genuine Power BI Desktop report (.pbix) and screenshots have not yet been added.
