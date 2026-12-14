@@ -2,6 +2,10 @@
 
 Portfolio project using Python, SQL and Power BI.
 
+**Live dashboard:** https://banking-financial-analysis.vercel.app
+
+Click a branch, channel, transaction type, or month. The KPIs, heatmap, and table follow that slice. The file is 650 synthetic transactions.
+
 ## Files
 - `data/bank_transactions.csv` — 650-row synthetic dataset
 - `notebooks/02_domain_analysis.ipynb` — domain-specific data quality checks, KPI analysis and visualizations
